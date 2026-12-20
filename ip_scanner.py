@@ -100,3 +100,7 @@ def check_shodan(ip):
 raw_ip = input("Type your IP: ")
 ip_addy = validate_ip(raw_ip)
 print(f"Valid IP: {ip_addy}")
+ip_info = check_ipinfo(ip_addy)
+ip_shodan = check_shodan(ip_addy)
+print (ip_info)
+print(ip_shodan)
